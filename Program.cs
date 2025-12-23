@@ -136,6 +136,7 @@ namespace RestaurantSystem
             Console.WriteLine($"Статус: {Status}");
             Console.WriteLine("Состав заказа:");
 			Console.WriteLine("Изменение сделано в ветке dev");
+            Console.WriteLine("Изменение сделано в ветке dev");
             foreach (var item in Items)
             {
                 Console.WriteLine($"  - {item.GetDishInfo()}");
